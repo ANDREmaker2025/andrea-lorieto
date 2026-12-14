@@ -30,10 +30,10 @@ nav:
   - Modulos Innovación :
     - MI01: innovacion/mi01.md
     - MI02: innovacion/mi02.md
-    - MI03: innovación/mi03.m
+    - MI03: innovación/mi03.md
 
   - Proyecto Integrador:
-    - 'VIVO' proyecto/'VIVO'.
+    - 'VIVO': proyecto/'VIVO'.
     - Presentación: proyecto/Presentación.
     - Preentrega: proyecto/Preentrega.
   - Referencias:
